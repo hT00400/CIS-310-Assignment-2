@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<circuit>
+  <version>2</version>
+  <attributes/>
+  <visualElements>
+    <visualElement>
+      <elementName>Register files.dig</elementName>
+      <elementAttributes/>
+      <pos x="380" y="160"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Register_ALU.dig</elementName>
+      <elementAttributes/>
+      <pos x="560" y="200"/>
+    </visualElement>
+  </visualElements>
+  <wires/>
+  <measurementOrdering/>
+</circuit>
